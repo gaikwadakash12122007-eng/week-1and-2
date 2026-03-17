@@ -11,4 +11,4 @@ public class l1q1 {
         sc.close();
     }
     
-}
+} 
